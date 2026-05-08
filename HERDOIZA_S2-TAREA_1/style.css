@@ -1,0 +1,167 @@
+/* =========================
+   CUSTOM PROPERTIES
+========================= */
+
+:root{
+    --color-primario: #803100;
+    --color-secundario: #cc8100;
+    --color-fondo: #f4f4f4;
+    --color-blanco: white;
+    --color-texto: #333;
+    --color-hover: yellow;
+    --color-info: #d9ecff;
+
+    --fuente-principal: Arial, sans-serif;
+
+    --espaciado: 20px;
+    --radio-borde: 10px;
+    --sombra: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+body{
+    font-family: var(--fuente-principal);
+    margin: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: var(--espaciado);
+    text-align: center;
+}
+
+/* =========================
+   NAV
+========================= */
+
+nav{
+    background-color: var(--color-secundario);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: var(--color-blanco);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: var(--color-hover);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding: 30px;
+}
+
+/* =========================
+   ARTICLE
+========================= */
+
+article{
+    background-color: var(--color-blanco);
+    padding: var(--espaciado);
+    margin-bottom: 20px;
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra);
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+form{
+    max-width: 500px;
+    margin: auto;
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.radio-group,
+.checkbox-group{
+    margin-top: 10px;
+}
+
+.radio-group input,
+.checkbox-group input{
+    width: auto;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+button{
+    margin-top: 20px;
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: var(--color-primario);
+}
+
+/* =========================
+   MENSAJE
+========================= */
+
+#mensaje{
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+    display: none;
+}
+
+/* =========================
+   CONTENIDO EXTRA
+========================= */
+
+#contenidoExtra{
+    display: none;
+    margin-top: 15px;
+    background-color: var(--color-info);
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 15px;
+}
